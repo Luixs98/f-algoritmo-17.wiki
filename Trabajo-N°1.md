@@ -15,12 +15,11 @@ En donde:
 #### Visibilidad
 Para especificar la visibilidad de un miembro de la clase (es decir, cualquier atributo o método), se coloca uno de los siguientes signos delante de ese miembro:
 
-"+"	Público
-"-"	Privado
-"#"	Protegido
-"/"	Derivado (se puede combinar con otro)
-"~"	Paquete
-
+1."+"	Público
+2. "-"	Privado
+3. "#"	Protegido
+4. "/"	Derivado (se puede combinar con otro)
+5.  "~"	Paquete
 ## Conclusiones:
 En si los diagramas de clase ayudan a ve el diseño u estructura de una clase, facilitando el entendimiento e interacción de la mismas .
 ## Recomendaciones:

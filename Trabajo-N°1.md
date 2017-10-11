@@ -9,9 +9,9 @@ En UML, una clase es representada por un rectángulo que posee tres divisiones:
 #### Atributos**(Intermedio)**
 #### Métodos u Operaciones**(Inferior)**
 En donde:
-**Superior:** Contiene el nombre de la Clase
-**Intermedio:** Contiene los atributos (o variables de instancia) que caracterizan a la Clase (pueden ser private, protected o public).
-**Inferior:** Contiene los métodos u operaciones, los cuales son la forma como interactúa el objeto con su entorno(dependiendo de la visibilidad: private, protected o public).
+* **Superior:** Contiene el nombre de la Clase
+* **Intermedio:** Contiene los atributos (o variables de instancia) que caracterizan a la Clase (pueden ser private, protected o public).
+* **Inferior:** Contiene los métodos u operaciones, los cuales son la forma como interactúa el objeto con su entorno(dependiendo de la visibilidad: private, protected o public).
 #### Visibilidad
 Para especificar la visibilidad de un miembro de la clase (es decir, cualquier atributo o método), se coloca uno de los siguientes signos delante de ese miembro:
 

@@ -20,7 +20,7 @@ Para especificar la visibilidad de un miembro de la clase (es decir, cualquier a
 * #Protegido
 * /Derivado (se puede combinar con otro)
 * ~Paquete
-Los mas utilizados son:
+##### Los mas utilizados son:
 1. public (+,): Indica que el atributo será visible tanto dentro como fuera de la clase, es decir, es accsesible desde todos lados.
 1. private (-,): Indica que el atributo sólo será accesible desde dentro de la clase (sólo sus métodos lo pueden accesar).
 1. protected (#,): Indica que el atributo no será accesible desde fuera de la clase, pero si podrá ser accesado por métodos de la clase además de las subclases que se deriven (ver herencia).

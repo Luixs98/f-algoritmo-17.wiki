@@ -32,7 +32,7 @@ Para modelar objetos complejos, n bastan los tipos de datos básicos que proveen
 * Asociación: 
 La relación entre clases conocida como Asociación, permite asociar objetos que colaboran entre si. Cabe destacar que no es una relación fuerte, es decir, el tiempo de vida de un objeto no depende del otro.
 ## Conclusiones:
-En si los diagramas de clase ayudan a ve el diseño u estructura de una clase, facilitando el entendimiento e interacción de la mismas, facilitando la solución de errores .
+En si los diagramas de clase ayudan a ver el diseño u estructura de una clase, facilitando el entendimiento e interacción de la mismas, facilitando la solución de errores .
 ## Recomendaciones:
 ## Biografía:
 `https://es.wikipedia.org/wiki/Diagrama_de_clases`

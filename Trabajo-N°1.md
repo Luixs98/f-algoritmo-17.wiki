@@ -36,6 +36,6 @@ En si los diagramas de clase ayudan a ve el diseño u estructura de una clase, f
 ## Recomendaciones:
 ## Biografía:
 `https://es.wikipedia.org/wiki/Diagrama_de_clases`
-`https://users.dcc.uchile.cl/~psalinas/uml/modelo.html`
+`https://users.dcc.uchile.cl/~psalinas/uml/modelo.html` 
 `https://www.youtube.com/watch?v=ISGogMfbV48`
 ## Anexos:

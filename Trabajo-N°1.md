@@ -35,7 +35,7 @@ La relación entre clases conocida como Asociación, permite asociar objetos que
 En si los diagramas de clase ayudan a ve el diseño u estructura de una clase, facilitando el entendimiento e interacción de la mismas, facilitando la solución de errores .
 ## Recomendaciones:
 ## Biografía:
-https://es.wikipedia.org/wiki/Diagrama_de_clases
-https://users.dcc.uchile.cl/~psalinas/uml/modelo.html
-https://www.youtube.com/watch?v=ISGogMfbV48
+`https://es.wikipedia.org/wiki/Diagrama_de_clases`
+`https://users.dcc.uchile.cl/~psalinas/uml/modelo.html`
+`https://www.youtube.com/watch?v=ISGogMfbV48`
 ## Anexos:
